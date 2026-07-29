@@ -4,7 +4,7 @@
 Herramienta avanzada desarrollada en **Python** para automatizar el procesamiento, cruce y formato ejecutivo de reportes de nómina complejos. Su propósito principal es eliminar las horas de trabajo manual repetitivo, reduciendo el margen de error humano y **devolviendo el recurso más valioso: el tiempo libre**.
 
 ## 💡 El Reto de Negocio
-Los cierres de nómina semanales o quincenales suelen requerir la consolidación de múltiples fuentes de información (archivos de exportación de sistemas y bases de datos de personal por departamento). Cruzar estos datos a mano, calcular totales por sucursal (Zamora, Tijuana, San Quintín), separar liquidaciones y aplicar formato corporativo en Excel toma horas de esfuerzo operativo periódico.
+Los cierres de nómina semanales o quincenales suelen requerir la consolidación de múltiples fuentes de información (archivos de exportación de sistemas y bases de datos de personal por departamento). Cruzar estos datos a mano, calcular totales por sucursal, separar liquidaciones y aplicar formato corporativo en Excel toma horas de esfuerzo operativo periódico.
 
 ## 🛠️ Solución Implementada
 * **Interfaz Interactiva (Tkinter):** Solicita dinámicamente el número de nómina a procesar mediante una ventana emergente intuitiva antes de iniciar el flujo.
